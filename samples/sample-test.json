@@ -1,0 +1,164 @@
+{
+  "format": "offline-test",
+  "version": 1,
+  "id": "sample-web-tech",
+  "title": "Sample: Web Technologies and Databases",
+  "subject": "Computational Thinking",
+  "instructions": "Answer all questions. Written answers are checked by your teacher if they do not match exactly.",
+  "durationMinutes": 20,
+  "shuffleQuestions": true,
+  "shuffleOptions": true,
+  "passMark": 50,
+  "showResult": "score",
+  "reviewFill": true,
+  "questions": [
+    {
+      "id": "qmxfzn34fh3qluf0",
+      "type": "mcq",
+      "text": "What is a database?",
+      "marks": 1,
+      "options": [
+        "A place to store and organise information",
+        "A language used to style web pages",
+        "Software used to write code",
+        "A web browser"
+      ]
+    },
+    {
+      "id": "qmxfzn34gi5gmyt1",
+      "type": "mcq",
+      "text": "What does a key do in a database?",
+      "marks": 1,
+      "options": [
+        "Changes the colour of a table",
+        "Uniquely identifies each record so no two are the same",
+        "Deletes duplicate tables",
+        "Connects the database to the internet"
+      ]
+    },
+    {
+      "id": "qmxfzn34gvgeew42",
+      "type": "mcq",
+      "text": "Which tag defines a paragraph in HTML?",
+      "marks": 1,
+      "options": [
+        "<p>",
+        "<br>",
+        "<h1>",
+        "<a>"
+      ]
+    },
+    {
+      "id": "qmxfzn34g3bb8ux3",
+      "type": "mcq",
+      "text": "Which tag links an external style sheet to an HTML page?",
+      "marks": 1,
+      "options": [
+        "<style>",
+        "<link>",
+        "<script>",
+        "<a>"
+      ]
+    },
+    {
+      "id": "qmxfzn34gorkcip4",
+      "type": "mcq",
+      "text": "In an HTML table, which tag defines a table row?",
+      "marks": 1,
+      "options": [
+        "<td>",
+        "<th>",
+        "<tr>",
+        "<table>"
+      ]
+    },
+    {
+      "id": "qmxfzn34h494cd65",
+      "type": "tf",
+      "text": "HTML is a programming language.",
+      "marks": 1,
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": "qmxfzn34hvxi6xa6",
+      "type": "tf",
+      "text": "The content of a static website stays the same until a developer updates it.",
+      "marks": 1,
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": "qmxfzn34huyye6r7",
+      "type": "multi",
+      "text": "Which of these are server-side technologies used to build dynamic websites? (Select all that apply)",
+      "marks": 2,
+      "options": [
+        "PHP",
+        "ASP.NET",
+        "Node.js",
+        "CSS",
+        "HTML"
+      ]
+    },
+    {
+      "id": "qmxfzn34he3qvux8",
+      "type": "multi",
+      "text": "Which of these are code editors? (Select all that apply)",
+      "marks": 2,
+      "options": [
+        "Visual Studio Code",
+        "Sublime Text",
+        "Wix",
+        "Squarespace"
+      ]
+    },
+    {
+      "id": "qmxfzn34hg6jjh79",
+      "type": "fill",
+      "text": "SQL is a special language used to ______ a database.",
+      "marks": 1,
+      "options": []
+    },
+    {
+      "id": "qmxfzn34hd4ayfs10",
+      "type": "fill",
+      "text": "CSS stands for Cascading ______ Sheets.",
+      "marks": 1,
+      "options": []
+    },
+    {
+      "id": "qmxfzn34hj1q92y11",
+      "type": "fill",
+      "text": "The ______ attribute of the <img> tag gives a text description of the image.",
+      "marks": 1,
+      "options": []
+    },
+    {
+      "id": "qmxfzn34iddoesb12",
+      "type": "fill",
+      "text": "What does WYSIWYG stand for?",
+      "marks": 2,
+      "options": []
+    },
+    {
+      "id": "qmxfzn34i1thnht13",
+      "type": "fill",
+      "text": "Which HTML tag creates the largest heading?",
+      "marks": 1,
+      "options": []
+    },
+    {
+      "id": "qmxfzn34i2zoxvf14",
+      "type": "fill",
+      "text": "MongoDB is an example of a ______ (non-relational) database.",
+      "marks": 1,
+      "options": []
+    }
+  ],
+  "key": "eyJxbXhmem4zNGZoM3FsdWYwIjowLCJxbXhmem4zNGdpNWdteXQxIjoxLCJxbXhmem4zNGd2Z2VldzQyIjowLCJxbXhmem4zNGczYmI4dXgzIjoxLCJxbXhmem4zNGdvcmtjaXA0IjoyLCJxbXhmem4zNGg0OTRjZDY1IjoxLCJxbXhmem4zNGh2eGk2eGE2IjowLCJxbXhmem4zNGh1eXllNnI3IjpbMCwxLDJdLCJxbXhmem4zNGhlM3F2dXg4IjpbMCwxXSwicW14ZnpuMzRoZzZqamg3OSI6WyJxdWVyeSJdLCJxbXhmem4zNGhkNGF5ZnMxMCI6WyJTdHlsZSJdLCJxbXhmem4zNGhqMXE5MnkxMSI6WyJhbHQiXSwicW14ZnpuMzRpZGRvZXNiMTIiOlsiV2hhdCBZb3UgU2VlIElzIFdoYXQgWW91IEdldCJdLCJxbXhmem4zNGkxdGhuaHQxMyI6WyI8aDE+IiwiaDEiXSwicW14ZnpuMzRpMnpveHZmMTQiOlsiTm9TUUwiXX0="
+}

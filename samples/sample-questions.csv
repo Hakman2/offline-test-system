@@ -1,0 +1,16 @@
+﻿type,question,option1,option2,option3,option4,option5,option6,answer,marks
+mcq,What is a database?,A place to store and organise information,A language used to style web pages,Software used to write code,A web browser,,,A,1
+mcq,What does a key do in a database?,Changes the colour of a table,Uniquely identifies each record so no two are the same,Deletes duplicate tables,Connects the database to the internet,,,B,1
+mcq,Which tag defines a paragraph in HTML?,<p>,<br>,<h1>,<a>,,,A,1
+mcq,Which tag links an external style sheet to an HTML page?,<style>,<link>,<script>,<a>,,,B,1
+mcq,"In an HTML table, which tag defines a table row?",<td>,<th>,<tr>,<table>,,,C,1
+tf,HTML is a programming language.,,,,,,,FALSE,1
+tf,The content of a static website stays the same until a developer updates it.,,,,,,,TRUE,1
+multi,Which of these are server-side technologies used to build dynamic websites? (Select all that apply),PHP,ASP.NET,Node.js,CSS,HTML,,A;B;C,2
+multi,Which of these are code editors? (Select all that apply),Visual Studio Code,Sublime Text,Wix,Squarespace,,,A;B,2
+fill,SQL is a special language used to ______ a database.,,,,,,,query,1
+fill,CSS stands for Cascading ______ Sheets.,,,,,,,Style,1
+fill,The ______ attribute of the <img> tag gives a text description of the image.,,,,,,,alt,1
+fill,What does WYSIWYG stand for?,,,,,,,What You See Is What You Get,2
+fill,Which HTML tag creates the largest heading?,,,,,,,<h1>|h1,1
+fill,MongoDB is an example of a ______ (non-relational) database.,,,,,,,NoSQL,1

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline Test System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <a href="#" id="home-link" class="brand">Offline Test System</a>
+    <span class="muted">Works without internet</span>
+  </header>
+
+  <noscript><p class="notice">This page needs JavaScript. Please turn it on in your browser.</p></noscript>
+
+  <main id="app" class="app"></main>
+
+  <div id="toasts" aria-live="polite"></div>
+  <div id="slip" aria-hidden="true"></div>
+
+  <script src="js/util.js"></script>
+  <script src="js/grading.js"></script>
+  <script src="js/testdata.js"></script>
+  <script src="js/student.js"></script>
+  <script src="js/teacher.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
